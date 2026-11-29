@@ -15,6 +15,7 @@
       "tipo": "atendimento",
       "fotoPerfil": null,
       "nomePadrao": "atendimento"
+    },
     {
       "usuario": "triagem",
       "nome": "triagem",
